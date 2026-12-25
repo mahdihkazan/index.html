@@ -1,493 +1,1086 @@
-
 <!DOCTYPE html>
 <html lang="ar" dir="rtl">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Morocco Style & Tex 2027 | Egyptian Pavilion CRM</title>
-<style>
-:root {
-  --bg:#f4f6fa;--panel:#fff;--text:#182230;--muted:#687588;
-  --line:#e3e8ef;--primary:#176b52;--primary2:#0f513d;
-  --soft:#e9f5ef;--danger:#c0392b;--warning:#a86c00;
-  --shadow:0 4px 18px rgba(20,35,50,.06);
-}
-[data-theme="dark"] {
-  --bg:#111a22;--panel:#1c2934;--text:#edf3f7;--muted:#a5b4c2;
-  --line:#30404e;--primary:#42b58c;--primary2:#278466;
-  --soft:#203b32;--danger:#ff7770;--warning:#e5b44c;
-  --shadow:0 4px 18px rgba(0,0,0,.2);
-}
-*{box-sizing:border-box}
-body{margin:0;background:var(--bg);color:var(--text);font-family:Tahoma,Arial,sans-serif;line-height:1.7}
-button,input,select,textarea{font:inherit}
-button{cursor:pointer}
-.topbar{background:#153e34;color:white;padding:18px 24px;display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
-.topbar h1{font-size:20px;margin:0}
-.topbar p{margin:3px 0 0;color:#c6e4d7;font-size:13px}
-.top-actions{display:flex;gap:8px;flex-wrap:wrap}
-.top-actions button{border:1px solid #ffffff55;background:#ffffff12;color:white;border-radius:8px;padding:8px 12px}
-.container{max-width:1450px;margin:auto;padding:20px}
-.layout{display:grid;grid-template-columns:330px minmax(0,1fr);gap:18px;align-items:start}
-.panel{background:var(--panel);border:1px solid var(--line);border-radius:13px;padding:17px;box-shadow:var(--shadow);margin-bottom:15px}
-.panel h2{font-size:17px;margin:0 0 12px}
-.panel h3{font-size:15px;margin:14px 0 8px}
-label{display:block;font-size:13px;color:var(--muted);margin:9px 0 4px}
-input,select,textarea{width:100%;padding:10px 11px;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--text);outline:none}
-textarea{min-height:100px;resize:vertical}
-input:focus,select:focus,textarea:focus{border-color:var(--primary)}
-button.primary{background:var(--primary);color:white;border:0;border-radius:8px;padding:10px 14px}
-button.secondary{background:var(--soft);color:var(--primary);border:1px solid var(--line);border-radius:8px;padding:9px 12px}
-button.danger{background:#fff0ee;color:var(--danger);border:1px solid #f0c8c3;border-radius:8px;padding:8px 10px}
-button.small{padding:6px 9px;font-size:12px}
-.full{width:100%;margin-top:10px}
-.row{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
-.row>*{flex:1}
-.muted{color:var(--muted);font-size:13px}
-.statgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:9px;margin-bottom:15px}
-.stat{background:var(--soft);border-radius:10px;padding:12px}
-.stat strong{display:block;font-size:23px;color:var(--primary)}
-.stat span{font-size:12px;color:var(--muted)}
-.tabs{display:flex;gap:7px;flex-wrap:wrap;margin:12px 0}
-.tabs button{border:1px solid var(--line);background:var(--bg);color:var(--text);border-radius:8px;padding:8px 12px}
-.tabs button.active{background:var(--primary);color:white;border-color:var(--primary)}
-.script{white-space:pre-wrap;background:var(--bg);border:1px solid var(--line);padding:16px;border-radius:10px;font-size:15px;min-height:180px}
-.script-actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}
-.timer{font-size:32px;font-weight:bold;color:var(--primary);font-variant-numeric:tabular-nums;text-align:center}
-.company-list{max-height:250px;overflow:auto;margin-top:10px}
-.company-item{padding:9px;border-bottom:1px solid var(--line);cursor:pointer}
-.company-item:hover,.company-item.selected{background:var(--soft)}
-.company-item strong{display:block;font-size:13px}
-.company-item small{color:var(--muted)}
-.badge{display:inline-block;border-radius:20px;padding:2px 8px;font-size:11px;background:var(--soft);color:var(--primary)}
-table{width:100%;border-collapse:collapse;font-size:13px}
-td,th{padding:8px;border-bottom:1px solid var(--line);text-align:right}
-th{color:var(--muted)}
-.hidden{display:none!important}
-.footer{text-align:center;color:var(--muted);font-size:12px;padding:20px}
-@media(max-width:900px){.layout{grid-template-columns:1fr}.container{padding:12px}.statgrid{grid-template-columns:repeat(3,1fr)}}
-@media(max-width:480px){.statgrid{grid-template-columns:1fr 1fr}.topbar{padding:14px}}
-</style>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>مساعد المكالمات | Morocco Fashion Style & Tex 2027</title>
+  <style>
+    :root {
+      --bg: #f6f7f9;
+      --surface: #ffffff;
+      --surface-2: #eef2f6;
+      --text: #141923;
+      --muted: #5a6577;
+      --border: #dde3ec;
+      --accent: #0f5c4c;
+      --accent-soft: #e6f3ef;
+      --warn-bg: #fff8e7;
+      --warn-border: #f0cf7a;
+      --warn-text: #735000;
+      --radius: 14px;
+      --shadow: 0 2px 10px rgba(20, 25, 35, 0.05);
+    }
+
+    * { box-sizing: border-box; }
+
+    html, body {
+      margin: 0;
+      padding: 0;
+      background: var(--bg);
+      color: var(--text);
+      font-family: system-ui, -apple-system, "Segoe UI", Tahoma, "Noto Naskh Arabic", Arial, sans-serif;
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    /* Top bar */
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      background: rgba(255, 255, 255, 0.94);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .topbar-inner {
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 10px 14px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      min-width: 0;
+    }
+
+    .brand-badge {
+      background: var(--accent);
+      color: #fff;
+      font-weight: 700;
+      font-size: 12px;
+      padding: 5px 9px;
+      border-radius: 999px;
+      white-space: nowrap;
+    }
+
+    .brand-title {
+      font-weight: 700;
+      font-size: 15px;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .topbar-actions {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    .pill-btn {
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--text);
+      padding: 7px 12px;
+      border-radius: 10px;
+      font-size: 13px;
+      font-weight: 600;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      transition: background 0.15s, border-color 0.15s;
+    }
+
+    .pill-btn:hover { background: var(--surface-2); }
+    .pill-btn.primary {
+      background: var(--accent);
+      color: #fff;
+      border-color: var(--accent);
+    }
+    .pill-btn.primary:hover { opacity: 0.92; }
+
+    /* Navigation tabs */
+    .nav-wrap {
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 0 14px 10px;
+      display: flex;
+      gap: 6px;
+      overflow-x: auto;
+      scrollbar-width: thin;
+    }
+
+    .nav-tab {
+      flex: 0 0 auto;
+      border: 1px solid transparent;
+      background: var(--surface-2);
+      color: var(--muted);
+      padding: 8px 12px;
+      border-radius: 10px;
+      font-size: 13px;
+      font-weight: 600;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      white-space: nowrap;
+    }
+
+    .nav-tab .k {
+      font-size: 11px;
+      opacity: 0.75;
+      background: rgba(0, 0, 0, 0.06);
+      padding: 1px 6px;
+      border-radius: 6px;
+    }
+
+    .nav-tab.active {
+      background: var(--accent-soft);
+      color: var(--accent);
+      border-color: rgba(15, 92, 76, 0.25);
+    }
+
+    /* Main container */
+    main {
+      max-width: 1120px;
+      margin: 16px auto 64px;
+      padding: 0 14px;
+    }
+
+    /* Compact live context strip */
+    .context-strip {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 12px 14px;
+      margin-bottom: 16px;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
+      gap: 10px;
+      box-shadow: var(--shadow);
+    }
+
+    .field label {
+      display: block;
+      font-size: 11px;
+      font-weight: 700;
+      color: var(--muted);
+      margin-bottom: 4px;
+    }
+
+    .field input, .field select {
+      width: 100%;
+      padding: 9px 11px;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      font-size: 14px;
+      background: #fff;
+      color: var(--text);
+      font-family: inherit;
+    }
+
+    .field input:focus, .field select:focus {
+      outline: 2px solid rgba(15, 92, 76, 0.25);
+      border-color: var(--accent);
+    }
+
+    /* Sections */
+    .section { display: none; }
+    .section.active { display: block; }
+
+    .section-head {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 8px;
+      margin-bottom: 12px;
+    }
+
+    .section-head h1, .section-head h2 {
+      margin: 0;
+      font-size: 20px;
+    }
+
+    .section-head p {
+      margin: 0;
+      color: var(--muted);
+      font-size: 13px;
+    }
+
+    /* Cards & scripts */
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 16px;
+      margin-bottom: 12px;
+      box-shadow: var(--shadow);
+    }
+
+    .card-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      margin-bottom: 8px;
+      flex-wrap: wrap;
+    }
+
+    .card-title {
+      font-weight: 700;
+      font-size: 15px;
+      margin: 0;
+    }
+
+    .tag {
+      font-size: 11px;
+      font-weight: 700;
+      padding: 3px 8px;
+      border-radius: 999px;
+      background: var(--surface-2);
+      color: var(--muted);
+    }
+
+    .script-box {
+      background: #f9fbfc;
+      border: 1px solid #e6ecf2;
+      border-right: 4px solid var(--accent);
+      border-radius: 10px;
+      padding: 12px 14px;
+      font-size: 15px;
+      white-space: pre-line;
+      color: var(--text);
+    }
+
+    .copy-btn {
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--text);
+      padding: 6px 11px;
+      border-radius: 9px;
+      font-size: 12px;
+      font-weight: 700;
+      cursor: pointer;
+      white-space: nowrap;
+    }
+
+    .copy-btn:hover { background: var(--surface-2); }
+    .copy-btn.copied {
+      background: var(--accent);
+      color: #fff;
+      border-color: var(--accent);
+    }
+
+    /* Accordions */
+    details {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      margin-bottom: 10px;
+      box-shadow: var(--shadow);
+      overflow: hidden;
+    }
+
+    summary {
+      list-style: none;
+      cursor: pointer;
+      padding: 14px 16px;
+      font-weight: 700;
+      font-size: 15px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+
+    summary::-webkit-details-marker { display: none; }
+    summary:hover { background: #fafbfd; }
+
+    .details-body {
+      padding: 0 16px 16px;
+      border-top: 1px solid #eef2f6;
+    }
+
+    /* Notice / disclaimer */
+    .notice {
+      background: var(--warn-bg);
+      border: 1px solid var(--warn-border);
+      color: var(--warn-text);
+      border-radius: 12px;
+      padding: 11px 14px;
+      font-size: 13px;
+      margin-bottom: 12px;
+      font-weight: 600;
+    }
+
+    /* Table */
+    .table-wrap { overflow-x: auto; }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 14px;
+    }
+    th, td {
+      padding: 11px 12px;
+      border-bottom: 1px solid var(--border);
+      text-align: right;
+    }
+    th:last-child, td:last-child { text-align: left; }
+    th { background: var(--surface-2); font-weight: 700; }
+
+    /* Search box */
+    .search-row {
+      display: flex;
+      gap: 8px;
+      margin-bottom: 12px;
+    }
+
+    .search-row input {
+      flex: 1;
+      padding: 10px 13px;
+      border: 1px solid var(--border);
+      border-radius: 11px;
+      font-size: 14px;
+      background: #fff;
+      font-family: inherit;
+    }
+
+    /* Cheat sheet grid */
+    .grid-2 {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 12px;
+    }
+
+    .kv-list {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      font-size: 14px;
+    }
+    .kv-list li {
+      padding: 6px 0;
+      border-bottom: 1px dashed var(--border);
+      display: flex;
+      justify-content: space-between;
+      gap: 10px;
+    }
+    .kv-list li:last-child { border-bottom: none; }
+
+    /* Modal / Shortcuts Drawer */
+    dialog {
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 20px;
+      max-width: 480px;
+      width: calc(100% - 28px);
+      box-shadow: 0 20px 50px rgba(0,0,0,0.2);
+      font-family: inherit;
+    }
+    dialog::backdrop { background: rgba(15, 23, 42, 0.45); }
+    .kbd {
+      display: inline-block;
+      background: var(--surface-2);
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      padding: 2px 7px;
+      font-size: 12px;
+      font-weight: 700;
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+    }
+
+    /* Toast */
+    .toast {
+      position: fixed;
+      bottom: 18px;
+      left: 50%;
+      transform: translateX(-50%) translateY(20px);
+      background: #141923;
+      color: #fff;
+      padding: 9px 16px;
+      border-radius: 999px;
+      font-size: 13px;
+      font-weight: 600;
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.2s, transform 0.2s;
+      z-index: 100;
+    }
+    .toast.show { opacity: 1; transform: translateX(-50%) translateY(0); }
+
+    @media (max-width: 640px) {
+      .script-box { font-size: 14.5px; }
+      .topbar-inner { padding: 10px 12px; }
+    }
+  </style>
 </head>
 <body>
-<header class="topbar">
-  <div>
-    <h1>Morocco Style & Tex 2027</h1>
-    <p>Egyptian Pavilion · Sales & Outreach Workspace</p>
-  </div>
-  <div class="top-actions">
-    <button onclick="toggleTheme()">تغيير المظهر</button>
-    <button onclick="showHelp()">اختصارات لوحة المفاتيح</button>
-  </div>
-</header>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="brand">
+        <span class="brand-badge">الجناح المصري</span>
+        <span class="brand-title">Morocco Fashion Style & Tex 2027</span>
+      </div>
+      <div class="topbar-actions">
+        <button class="pill-btn" type="button" onclick="openShortcuts()">اختصارات <span class="kbd">?</span></button>
+        <button class="pill-btn" type="button" onclick="clearPersonalization()">مسح الحقول</button>
+        <button class="pill-btn primary" type="button" onclick="switchTab('cheat')">ورقة سريعة</button>
+      </div>
+    </div>
 
-<div class="container">
-  <div class="statgrid">
-    <div class="stat"><strong id="totalCount">0</strong><span>إجمالي الشركات</span></div>
-    <div class="stat"><strong id="contactedCount">0</strong><span>تم التواصل</span></div>
-    <div class="stat"><strong id="followCount">0</strong><span>متابعة مطلوبة</span></div>
-  </div>
+    <nav class="nav-wrap" aria-label="أقسام المكالمة">
+      <button class="nav-tab active" data-tab="prep" onclick="switchTab('prep')"><span class="k">1</span> قبل المكالمة</button>
+      <button class="nav-tab" data-tab="open" onclick="switchTab('open')"><span class="k">2</span> الافتتاح</button>
+      <button class="nav-tab" data-tab="pitch" onclick="switchTab('pitch')"><span class="k">3</span> شرح المعرض</button>
+      <button class="nav-tab" data-tab="pricing" onclick="switchTab('pricing')"><span class="k">4</span> الأسعار</button>
+      <button class="nav-tab" data-tab="objections" onclick="switchTab('objections')"><span class="k">5</span> الاعتراضات</button>
+      <button class="nav-tab" data-tab="whatsapp" onclick="switchTab('whatsapp')"><span class="k">6</span> واتساب</button>
+      <button class="nav-tab" data-tab="close" onclick="switchTab('close')"><span class="k">7</span> الإغلاق</button>
+      <button class="nav-tab" data-tab="cheat" onclick="switchTab('cheat')"><span class="k">8</span> ملخّص سريع</button>
+    </nav>
+  </header>
 
-  <div class="layout">
-    <aside>
-      <section class="panel">
-        <h2>الشركات وجهات الاتصال</h2>
-        <input id="search" placeholder="ابحث عن شركة أو شخص..." oninput="renderCompanies()">
-        <label>القطاع</label>
-        <select id="sectorFilter" onchange="renderCompanies()">
-          <option value="">كل القطاعات</option>
-          <option>الأقمشة</option><option>الغزل والخيوط</option>
-          <option>الدنيم والكتان</option><option>المنسوجات</option>
+  <main>
+    <!-- Live personalization bar (in-memory only, no CRM/storage) -->
+    <section class="context-strip" aria-label="تخصيص سريع للمكالمة">
+      <div class="field">
+        <label for="customerName">اسم العميل</label>
+        <input id="customerName" type="text" placeholder="مثال: أحمد" oninput="renderAll()" />
+      </div>
+      <div class="field">
+        <label for="salesName">اسمك (المندوب)</label>
+        <input id="salesName" type="text" placeholder="مثال: كريم" oninput="renderAll()" />
+      </div>
+      <div class="field">
+        <label for="sector">القطاع</label>
+        <select id="sector" onchange="renderAll()">
+          <option value="الأقمشة">الأقمشة (Fabrics)</option>
+          <option value="الخيوط والغزل">الخيوط والغزل (Yarn & Spinning)</option>
+          <option value="الدنيم">الدنيم (Denim)</option>
+          <option value="الكتان">الكتان (Linen)</option>
+          <option value="المواد الخام والمنسوجات">المواد الخام والمنسوجات</option>
         </select>
-        <label>حالة التواصل</label>
-        <select id="statusFilter" onchange="renderCompanies()">
-          <option value="">كل الحالات</option>
-          <option>لم يتم التواصل</option><option>تم التواصل</option>
-          <option>لم يرد</option><option>مهتم</option>
-          <option>متابعة</option><option>غير مهتم</option>
-        </select>
-        <div class="company-list" id="companyList"></div>
-        <hr style="border:0;border-top:1px solid var(--line);margin:14px 0">
-        <h3>إضافة شركة</h3>
-        <label>اسم الشركة</label><input id="newCompany" placeholder="Company name">
-        <label>الدولة</label><input id="newCountry" placeholder="Egypt">
-        <label>اسم الشخص المسؤول</label><input id="newContact" placeholder="Contact person">
-        <label>المنصب</label><input id="newRole" placeholder="Export Manager">
-        <label>رقم الهاتف</label><input id="newPhone" placeholder="+20...">
-        <label>البريد الإلكتروني</label><input id="newEmail" placeholder="email@company.com">
-        <label>القطاع</label>
-        <select id="newSector">
-          <option>الأقمشة</option><option>الغزل والخيوط</option>
-          <option>الدنيم والكتان</option><option>المنسوجات</option>
-        </select>
-        <button class="primary full" onclick="addCompany()">إضافة الشركة</button>
-        <button class="secondary full" onclick="exportCSV()">تصدير الشركات CSV</button>
-      </section>
+      </div>
+      <div class="field">
+        <label for="followupDay">يوم المتابعة</label>
+        <input id="followupDay" type="text" placeholder="[اليوم]" oninput="renderAll()" />
+      </div>
+      <div class="field">
+        <label for="followupTime">وقت المتابعة</label>
+        <input id="followupTime" type="text" placeholder="[الوقت]" oninput="renderAll()" />
+      </div>
+    </section>
 
-      <section class="panel">
-        <h2>بيانات الشركة المختارة</h2>
-        <div id="selectedCompany" class="muted">اختار شركة من القائمة أو أضف شركة جديدة.</div>
-        <div id="editArea" class="hidden">
-          <label>اسم الشركة</label><input id="editName">
-          <label>الشخص المسؤول</label><input id="editContact">
-          <label>المنصب</label><input id="editRole">
-          <label>الهاتف</label><input id="editPhone">
-          <label>البريد الإلكتروني</label><input id="editEmail">
-          <label>حالة التواصل</label>
-          <select id="editStatus">
-            <option>لم يتم التواصل</option><option>تم التواصل</option>
-            <option>لم يرد</option><option>مهتم</option>
-            <option>متابعة</option><option>غير مهتم</option>
-          </select>
-          <label>ملاحظات</label><textarea id="editNotes"></textarea>
-          <button class="primary full" onclick="saveCompany()">حفظ التعديلات</button>
-          <button class="danger full" onclick="deleteCompany()">حذف الشركة</button>
+    <!-- 1. Before the Call -->
+    <section id="sec-prep" class="section active">
+      <div class="section-head">
+        <div>
+          <h1>1. قبل المكالمة</h1>
+          <p>أداة سكربت شخصية للمكالمات فقط — لا توجد قاعدة بيانات أو حفظ لبيانات العملاء.</p>
         </div>
-      </section>
-    </aside>
+      </div>
 
-    <main>
-      <section class="panel">
-        <h2>مؤقت المكالمة</h2>
-        <div class="timer" id="timer">00:00:00</div>
-        <div class="row">
-          <button class="primary" onclick="startTimer()">بدء المكالمة</button>
-          <button class="secondary" onclick="pauseTimer()">إيقاف مؤقت</button>
-          <button class="secondary" onclick="resetTimer()">إعادة ضبط</button>
-          <button class="secondary" onclick="logCall()">تسجيل المكالمة</button>
+      <div class="grid-2">
+        <div class="card">
+          <h2 class="card-title">معلومات الحدث</h2>
+          <ul class="kv-list">
+            <li><span>الحدث</span><strong>الدورة 12 – Morocco Fashion Style & Tex</strong></li>
+            <li><span>التاريخ</span><strong>1–4 أبريل 2027</strong></li>
+            <li><span>المكان</span><strong>مركز محمد السادس للمعارض، الجديدة، المغرب</strong></li>
+            <li><span>المشاركة</span><strong>الجناح الوطني المصري</strong></li>
+            <li><span>المنظّم</span><strong>مجموعة بيراميدز (Pyramids Group)</strong></li>
+          </ul>
         </div>
-        <p class="muted" id="callMessage">اختار الشركة قبل بدء المكالمة.</p>
-      </section>
-
-      <section class="panel">
-        <h2>نصوص المكالمات – باللهجة اللبنانية</h2>
-        <div class="tabs">
-          <button class="active" onclick="showScript('opening',this)">1. الافتتاحية</button>
-          <button onclick="showScript('pitch',this)">2. العرض</button>
-          <button onclick="showScript('benefits',this)">3. الفوائد</button>
-          <button onclick="showScript('objections',this)">4. الاعتراضات</button>
-          <button onclick="showScript('closing',this)">5. التسكير</button>
+        <div class="card">
+          <h2 class="card-title">جاهزية سريعة</h2>
+          <p style="margin:0 0 10px;color:var(--muted);font-size:14px;">
+            اكتب اسم العميل واسمك والقطاع بالأعلى، ثم استخدم أرقام لوحة المفاتيح <strong>1–8</strong> للتنقل فوراً أثناء المكالمة، أو <strong>/</strong> للبحث في الاعتراضات.
+          </p>
+          <div style="display:flex;gap:8px;flex-wrap:wrap;">
+            <button class="pill-btn primary" type="button" onclick="switchTab('open')">ابدأ بالافتتاح (2)</button>
+            <button class="pill-btn" type="button" onclick="switchTab('objections')">الاعتراضات (5)</button>
+          </div>
         </div>
-        <div class="script" id="scriptText"></div>
-        <div class="script-actions">
-          <button class="primary" onclick="copyScript()">نسخ النص</button>
-          <button class="secondary" onclick="nextScript()">النص التالي</button>
+      </div>
+    </section>
+
+    <!-- 2. Opening the Call -->
+    <section id="sec-open" class="section">
+      <div class="section-head">
+        <div>
+          <h2>2. افتتاح المكالمة</h2>
+          <p>جمل مباشرة وسريعة للثواني الأولى.</p>
         </div>
-      </section>
+      </div>
 
-      <section class="panel">
-        <h2>رسائل واتساب</h2>
-        <div class="tabs">
-          <button class="active" onclick="showWhatsApp('intro',this)">دعوة أولية</button>
-          <button onclick="showWhatsApp('follow',this)">متابعة بعد الاتصال</button>
-          <button onclick="showWhatsApp('price',this)">الأسعار</button>
+      <div class="card">
+        <div class="card-top">
+          <h3 class="card-title">المقدمة الرئيسية</h3>
+          <button class="copy-btn" type="button" data-copy-target="script-open-main">نسخ</button>
         </div>
-        <div class="script" id="whatsappText"></div>
-        <button class="primary full" onclick="copyWhatsApp()">نسخ رسالة واتساب</button>
-      </section>
+        <div id="script-open-main" class="script-box"></div>
+      </div>
 
-      <section class="panel">
-        <h2>تسجيل نتيجة المكالمة</h2>
-        <label>نتيجة الاتصال</label>
-        <select id="callStatus">
-          <option>تم التواصل</option><option>لم يرد</option>
-          <option>مهتم</option><option>متابعة</option><option>غير مهتم</option>
-        </select>
-        <label>ملاحظات المكالمة</label>
-        <textarea id="callNotes" placeholder="مثلاً: طلب إرسال البروشور عبر واتساب..."></textarea>
-        <label>موعد المتابعة</label>
-        <input id="followDate" type="date">
-        <button class="primary full" onclick="saveCallResult()">حفظ نتيجة المكالمة</button>
-      </section>
+      <div class="card">
+        <div class="card-top">
+          <h3 class="card-title">إذا الشخص مش مسؤول عن المبيعات الدولية</h3>
+          <button class="copy-btn" type="button" data-copy-target="script-open-gatekeeper">نسخ</button>
+        </div>
+        <div id="script-open-gatekeeper" class="script-box"></div>
+      </div>
+    </section>
 
-      <section class="panel">
-        <h2>ورقة الغش السريعة</h2>
-        <h3>المعرض</h3>
-        <p>1–4 أبريل 2027 | منتزه محمد السادس للمعارض – الجديدة، المغرب.</p>
-        <h3>أسعار المشاركة</h3>
-        <table>
-          <tr><th>نوع المشاركة</th><th>السعر للمتر المربع</th></tr>
-          <tr><td>المشاركة الفردية</td><td>350 دولار</td></tr>
-          <tr><td>الجناح المصري – صادرات أقل من مليون دولار</td><td>حوالي 160 دولار</td></tr>
-          <tr><td>الجناح المصري – صادرات أكثر من مليون دولار</td><td>حوالي 230 دولار</td></tr>
-        </table>
-        <h3>أرقام الدورة السابقة</h3>
-        <table>
-          <tr><td>الزوار المهنيون</td><td>11,328 من 23 دولة</td></tr>
-          <tr><td>العارضون</td><td>470 من 20 دولة</td></tr>
-          <tr><td>لقاءات B2B</td><td>426</td></tr>
-        </table>
-        <h3>توزيع الزوار</h3>
-        <p>أفريقيا 40% · أوروبا 25% · الشرق الأوسط 20% · آسيا 10% · الأمريكتان 5%.</p>
-        <h3>شركات مصرية بارزة</h3>
-        <p>Zamzam Spinning، MLS، Ameritex، Kozman، Aktan Misr، Ansaj، Sherif El Seroughy، ULIWA Textile.</p>
-        <h3>شركات تركية بارزة – 38 شركة</h3>
-        <p>Sarar İplik، Marka Dokuma، Rubenis Holding، Şakirbey Kumaş، Alteks، Kurteks، RAM Kumaş.</p>
-        <h3>اتفاقيات التجارة</h3>
-        <p>اتفاقيات المغرب مع الاتحاد الأوروبي، اتفاقية أغادير، واتفاقية التجارة الحرة مع الولايات المتحدة.</p>
-      </section>
+    <!-- 3. Presenting the Exhibition -->
+    <section id="sec-pitch" class="section">
+      <div class="section-head">
+        <div>
+          <h2>3. شرح المعرض</h2>
+          <p>شرح طبيعي مختصر + إجابات سريعة قابلة للفتح.</p>
+        </div>
+      </div>
 
-      <section class="panel">
-        <h2>سجل الاتصالات</h2>
-        <div style="overflow-x:auto">
+      <div class="card">
+        <div class="card-top">
+          <h3 class="card-title">الفكرة العامة للمعرض</h3>
+          <button class="copy-btn" type="button" data-copy-target="script-pitch-main">نسخ</button>
+        </div>
+        <div id="script-pitch-main" class="script-box"></div>
+      </div>
+
+      <details open>
+        <summary>شو هو المعرض؟ <span class="tag">إجابة سريعة</span></summary>
+        <div class="details-body">
+          <div class="card-top" style="margin-top:10px;">
+            <span class="tag">سكربت</span>
+            <button class="copy-btn" type="button" data-copy-target="qa-what">نسخ</button>
+          </div>
+          <div id="qa-what" class="script-box">معرض المغرب الدولي للأقمشة والمنسوجات (الدورة 12)، يجمع المورّدين مع مشتري الخامات من 1 لـ 4 أبريل 2027 في الجديدة بالمغرب.</div>
+        </div>
+      </details>
+
+      <details>
+        <summary>مين بيزور المعرض؟ <span class="tag">إجابة سريعة</span></summary>
+        <div class="details-body">
+          <div class="card-top" style="margin-top:10px;">
+            <span class="tag">سكربت</span>
+            <button class="copy-btn" type="button" data-copy-target="qa-visitors">نسخ</button>
+          </div>
+          <div id="qa-visitors" class="script-box">مشترون مهنيون بالقطاع؛ بالدورة السابقة صار في 11,328 زائر مهني من 23 دولة.</div>
+        </div>
+      </details>
+
+      <details>
+        <summary>شو أنواع المشترين يلي بيحضروا؟ <span class="tag">إجابة سريعة</span></summary>
+        <div class="details-body">
+          <div class="card-top" style="margin-top:10px;">
+            <span class="tag">سكربت</span>
+            <button class="copy-btn" type="button" data-copy-target="qa-buyers">نسخ</button>
+          </div>
+          <div id="qa-buyers" class="script-box">مصانع الملابس الجاهزة، المستوردون، تجار الجملة، وفرق الشراء والتطوير في شركات النسيج.</div>
+        </div>
+      </details>
+
+      <details>
+        <summary>ليش مصنع نسيج لازم يشارك؟ <span class="tag">إجابة سريعة</span></summary>
+        <div class="details-body">
+          <div class="card-top" style="margin-top:10px;">
+            <span class="tag">سكربت</span>
+            <button class="copy-btn" type="button" data-copy-target="qa-why">نسخ</button>
+          </div>
+          <div id="qa-why" class="script-box">لحتى تعرضوا منتجات <span data-sector-slot></span> مباشرة قدّام مشترين جاهزين، وتعملوا لقاءات B2B فعلية (صار في 426 لقاء بالدورة الماضية).</div>
+        </div>
+      </details>
+
+      <details>
+        <summary>شو هو الجناح المصري؟ <span class="tag">إجابة سريعة</span></summary>
+        <div class="details-body">
+          <div class="card-top" style="margin-top:10px;">
+            <span class="tag">سكربت</span>
+            <button class="copy-btn" type="button" data-copy-target="qa-pavilion">نسخ</button>
+          </div>
+          <div id="qa-pavilion" class="script-box">مساحة وطنية مخصصة للشركات المصرية ضمن المعرض، بتعطي حضور أوضح وأسعار مشاركة خاصة مقارنة بالمشاركة الفردية.</div>
+        </div>
+      </details>
+    </section>
+
+    <!-- 4. Pricing and Participation -->
+    <section id="sec-pricing" class="section">
+      <div class="section-head">
+        <div>
+          <h2>4. الأسعار والمشاركة</h2>
+          <p>اعرض الأسعار كقيمة تقديرية لحين تأكيد المنظّم.</p>
+        </div>
+      </div>
+
+      <div class="notice">
+        تنبيه: الأسعار تقريبية لحين تأكيدها رسمياً من المنظّم (مجموعة بيراميدز)، ولا يتم الالتزام بتوافر المساحات أو شروط الحجز النهائية أثناء المكالمة.
+      </div>
+
+      <div class="card">
+        <div class="table-wrap">
           <table>
-            <thead><tr><th>الشركة</th><th>النتيجة</th><th>الوقت</th><th>الملاحظات</th></tr></thead>
-            <tbody id="logTable"><tr><td colspan="4">لا توجد اتصالات مسجلة بعد.</td></tr></tbody>
+            <thead>
+              <tr>
+                <th>نوع المشاركة</th>
+                <th>السعر للمتر المربع</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>مشاركة فردية (Individual participation)</td>
+                <td>$350</td>
+              </tr>
+              <tr>
+                <td>الجناح المصري – صادرات سنوية أقل من مليون دولار</td>
+                <td>تقريباً $160</td>
+              </tr>
+              <tr>
+                <td>الجناح المصري – صادرات سنوية أعلى من مليون دولار</td>
+                <td>تقريباً $230</td>
+              </tr>
+            </tbody>
           </table>
         </div>
-        <button class="secondary full" onclick="exportLogs()">تصدير سجل الاتصالات CSV</button>
-      </section>
-    </main>
-  </div>
-  <div class="footer">
-    Morocco Style & Tex 2027 · Egyptian Pavilion Outreach Workspace<br>
-    يعمل على GitHub Pages. البيانات محفوظة محلياً في المتصفح الحالي فقط.
-  </div>
-</div>
+      </div>
 
-<script>
-const STORAGE_KEY="morocco_tex_2027_crm_v1";
-let db=JSON.parse(localStorage.getItem(STORAGE_KEY)||"null")||{
-  companies:[],logs:[],theme:"light",selected:null
-};
-let timerSeconds=0,timerInterval=null,currentScript="opening",currentWA="intro";
+      <div class="card">
+        <div class="card-top">
+          <h3 class="card-title">سؤال تحديد الشريحة</h3>
+          <button class="copy-btn" type="button" data-copy-target="script-price-q">نسخ</button>
+        </div>
+        <div id="script-price-q" class="script-box">حتى أعطيك السعر المناسب، ممكن أعرف إذا صادرات شركتكم السنوية أقل من مليون دولار أو أكتر؟</div>
+      </div>
 
-function persist(){localStorage.setItem(STORAGE_KEY,JSON.stringify(db));}
-function esc(s=""){return String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));}
-function active(){return db.companies.find(c=>c.id===db.selected)||null;}
-function clean(v){return (v||"").trim();}
-function selectedName(){return active()?.name||"[اسم الشركة]";}
-function selectedContact(){return clean(active()?.contact);}
-function greeting(){return selectedContact()?`أستاذ ${selectedContact()}`:"حضرتك";}
-function addCompany(){
- const name=clean(document.getElementById("newCompany").value);
- if(!name){alert("أدخل اسم الشركة أولاً");return;}
- const c={
-  id:"C"+Date.now(),name,country:clean(document.getElementById("newCountry").value),
-  contact:clean(document.getElementById("newContact").value),
-  role:clean(document.getElementById("newRole").value),
-  phone:clean(document.getElementById("newPhone").value),
-  email:clean(document.getElementById("newEmail").value),
-  sector:document.getElementById("newSector").value,
-  status:"لم يتم التواصل",notes:""
- };
- db.companies.push(c);db.selected=c.id;persist();
- ["newCompany","newCountry","newContact","newRole","newPhone","newEmail"].forEach(id=>document.getElementById(id).value="");
- renderAll();
-}
-function renderCompanies(){
- const q=clean(document.getElementById("search").value).toLowerCase();
- const sector=document.getElementById("sectorFilter").value;
- const status=document.getElementById("statusFilter").value;
- const list=db.companies.filter(c=>
-  (!q||[c.name,c.contact,c.country,c.phone].join(" ").toLowerCase().includes(q))&&
-  (!sector||c.sector===sector)&&(!status||c.status===status)
- );
- document.getElementById("companyList").innerHTML=list.map(c=>`
- <div class="company-item ${db.selected===c.id?"selected":""}" onclick="selectCompany('${c.id}')">
- <strong>${esc(c.name)}</strong><small>${esc(c.country||"")} · ${esc(c.sector||"")} · ${esc(c.status)}</small>
- </div>`).join("")||'<p class="muted">لا توجد شركات. أضف شركة من النموذج أعلاه.</p>';
-}
-function selectCompany(id){db.selected=id;persist();renderAll();}
-function renderSelected(){
- const c=active(),area=document.getElementById("editArea");
- if(!c){document.getElementById("selectedCompany").textContent="اختار شركة من القائمة أو أضف شركة جديدة.";area.classList.add("hidden");return;}
- document.getElementById("selectedCompany").innerHTML=`<b>${esc(c.name)}</b><br>${esc(c.country||"")}<br>${esc(c.contact||"لا يوجد اسم جهة اتصال")}<br>${esc(c.phone||"")}<br><span class="badge">${esc(c.status)}</span>`;
- area.classList.remove("hidden");
- ["Name","Contact","Role","Phone","Email","Status","Notes"].forEach(k=>{
-  const key=k.toLowerCase(),el=document.getElementById("edit"+k);
-  if(el)el.value=c[key]||"";
- });
-}
-function saveCompany(){
- const c=active();if(!c)return;
- ["name","contact","role","phone","email","status","notes"].forEach(k=>{
-  const el=document.getElementById("edit"+k[0].toUpperCase()+k.slice(1));if(el)c[k]=el.value;
- });
- persist();renderAll();
-}
-function deleteCompany(){
- const c=active();if(!c)return;
- if(!confirm("هل تريد حذف هذه الشركة؟"))return;
- db.companies=db.companies.filter(x=>x.id!==c.id);db.selected=null;persist();renderAll();
-}
-const scripts={
- opening:()=>selectedContact()
- ?`مرحبا أستاذ ${selectedContact()}، يعطيك العافية. معك [اسمك] من معرض المغرب الدولي للأقمشة والمنسوجات (Morocco Style & Tex) بالجديدة من 1 لـ 4 أبريل 2027.
+      <div class="card">
+        <div class="card-top">
+          <h3 class="card-title">شرح بسيط للأسعار أثناء المكالمة</h3>
+          <button class="copy-btn" type="button" data-copy-target="script-price-explain">نسخ</button>
+        </div>
+        <div id="script-price-explain" class="script-box"></div>
+      </div>
+    </section>
 
-عم دقلك بخصوص الجناح المصري — مهتمين تبيعوا أقمشة/خيوط للمصانع والمستوردين بالمغرب وأفريقيا؟ بدك أبعتلك التفاصيل عالواتساب ولا أشرحلك الفكرة عالسريع؟`
- :`مرحبا، يعطيك العافية. معك [اسمك] من معرض المغرب الدولي للأقمشة والمنسوجات (Morocco Style & Tex) بالجديدة من 1 لـ 4 أبريل 2027.
+    <!-- 5. Questions and Objections -->
+    <section id="sec-objections" class="section">
+      <div class="section-head">
+        <div>
+          <h2>5. الأسئلة والاعتراضات</h2>
+          <p>ابحث بكلمة مفتاحية أو انسخ الرد فوراً.</p>
+        </div>
+      </div>
 
-ممكن أعرف مين الشخص المسؤول عن التصدير أو المبيعات الدولية؟ حابب أحكي معه بخصوص مشاركة شركتكم ضمن الجناح المصري.`
-,
- pitch:()=>`الفكرة ببساطة إنو المعرض من تنظيم مجموعة بيراميدز (خبرة 30 سنة)، وهو أكبر تجمع سنوي بالمنطقة لكل شي نسيج وأقمشة خام، خيوط، غزل، كتان، ودنيم.
+      <div class="search-row">
+        <input id="objSearch" type="search" placeholder="ابحث: غالي، المغرب، بكير، واتساب، وقت..." oninput="filterObjections()" />
+      </div>
 
-يلي بيجي يزورنا هون هنن مصانع ملابس جاهزة ومستوردين وتجار جملة جايين يشتروا خامات بالمتر وبالطن — بالدورة الماضية إجانا 11,328 زائر مهني من 23 دولة، واتعمل 426 لقاء تجاري مباشر (B2B).
+      <div id="objectionsList"></div>
+    </section>
 
-والأهم إلكن كمصنع مصري: تحت مظلة الجناح المصري بتاخدوا دعم وتوفير بالسعر مقارنة بالمشاركة الفردية، وبتكونوا موجودين بنفس الصالة مع كبار النسيج والغزل المصريين متل Zamzam Spinning، Ameritex، MLS، Kozman، Aktan Misr، وAnsaj، وغير 38 شركة أقمشة وخيوط تركية متل Sarar İplik، Marka Dokuma، Rubenis Holding، Şakirbey Kumaş، وAlteks.`,
- benefits:()=>`• توفير مباشر بالسعر ضمن الجناح المصري:
-  - المشاركة الفردية: 350 دولار/م².
-  - صادرات أقل من مليون دولار سنوياً: حوالي 160 دولار/م² (توفير أكتر من 50%).
-  - صادرات أكثر من مليون دولار سنوياً: حوالي 230 دولار/م².
+    <!-- 6. WhatsApp Follow-up Messages -->
+    <section id="sec-whatsapp" class="section">
+      <div class="section-head">
+        <div>
+          <h2>6. رسائل متابعة واتساب</h2>
+          <p>رسائل جاهزة بلهجة لبنانية/شامية ودودة ومهنية.</p>
+        </div>
+      </div>
+      <div id="whatsappList"></div>
+    </section>
 
-• مشترين خامات فعليين: مصانع ملابس جاهزة، مستوردين أقمشة، تجار جملة وموزعين وسلاسل إنتاج عم يدوروا على غزل وخيوط وكتان ودنيم وأقمشة.
+    <!-- 7. Closing the Call -->
+    <section id="sec-close" class="section">
+      <div class="section-head">
+        <div>
+          <h2>7. إغلاق المكالمة</h2>
+          <p>اختر الخاتمة حسب نتيجة الاتصال.</p>
+        </div>
+      </div>
 
-• سوق مفتوح وإعادة تصدير: اتفاقيات المغرب مع الاتحاد الأوروبي، اتفاقية أغادير، وأمريكا.
+      <div class="card">
+        <div class="card-top">
+          <h3 class="card-title">الإغلاق الرئيسي</h3>
+          <button class="copy-btn" type="button" data-copy-target="close-main">نسخ</button>
+        </div>
+        <div id="close-main" class="script-box"></div>
+      </div>
 
-• توزيع الزوار: أفريقيا 40%، أوروبا 25%، الشرق الأوسط 20%، آسيا 10%، والأمريكتان 5%.
+      <div class="card">
+        <div class="card-top">
+          <h3 class="card-title">لما يكون مهتم</h3>
+          <button class="copy-btn" type="button" data-copy-target="close-interested">نسخ</button>
+        </div>
+        <div id="close-interested" class="script-box"></div>
+      </div>
 
-• أجنحة وطنية: تركيا، الصين، مصر، باكستان، أوزبكستان، وإندونيسيا.`,
- objections:()=>`• «قدّيش السعر؟»
-الفردي 350 دولار للمتر. بس بالجناح المصري، إذا صادراتكم السنوية تحت المليون دولار المتر بحوالي 160 دولار (توفير أكتر من 50%)، وإذا فوق المليون دولار المتر بحوالي 230 دولار.
+      <div class="card">
+        <div class="card-top">
+          <h3 class="card-title">لما يطلب معاودة الاتصال</h3>
+          <button class="copy-btn" type="button" data-copy-target="close-callback">نسخ</button>
+        </div>
+        <div id="close-callback" class="script-box"></div>
+      </div>
 
-• «مين شركات الغزل والنسيج يلي حاجزة فعلاً؟»
-من مصر عندك Zamzam Spinning (غزل)، MLS (3 بوثات: A20, B10, B11)، Kozman (A7A, A4)، Ameritex، Aktan Misr، Ansaj، Sherif El Seroughy، وULIWA Textile. ومن تركيا لحالها في 38 شركة متل Sarar İplik، Marka Dokuma، Şakirbey Kumaş، RAM Kumaş، وKurteks.
+      <div class="card">
+        <div class="card-top">
+          <h3 class="card-title">لما ما يكون مهتم</h3>
+          <button class="copy-btn" type="button" data-copy-target="close-not-interested">نسخ</button>
+        </div>
+        <div id="close-not-interested" class="script-box"></div>
+      </div>
 
-• «ليش المغرب؟ نحنا بنبيع أقمشة وخامات»
-المغرب عنده صناعة ملابس جاهزة بتصدر لأوروبا وأمريكا، وكلها محتاجة خامات وأقمشة وخيوط ودنيم — غير إنو 40% من زوارنا من أفريقيا و25% من أوروبا.
+      <div class="card">
+        <div class="card-top">
+          <h3 class="card-title">بعد الموافقة على إرسال التفاصيل عالواتساب</h3>
+          <button class="copy-btn" type="button" data-copy-target="close-wa">نسخ</button>
+        </div>
+        <div id="close-wa" class="script-box"></div>
+      </div>
+    </section>
 
-• «بعدو بكيّر على أبريل 2027»
-معك حق، بس حصص الجناح المصري المدعومة محدودة، والمواقع المميزة عم تنحجز من هلق — MLS وKozman حجزوا أكتر من بوث عالبلان.
+    <!-- 8. Quick Reference / Cheat Sheet -->
+    <section id="sec-cheat" class="section">
+      <div class="section-head">
+        <div>
+          <h2>8. ملخّص سريع (Cheat Sheet)</h2>
+          <p>نظرة فورية أثناء الاتصال.</p>
+        </div>
+      </div>
 
-• «ابعتلي التفاصيل عالواتساب»
-تكرم عينك، هلق دغري ببعتلك البروشور والخريطة والأسماء. بس كرمال أبعتلك العرض المالي المظبوط لشركتكن، صادراتكن السنوية تقريباً تحت المليون دولار ولا فوق المليون؟`,
- closing:()=>`ممتاز ${greeting()}، رح أبعتلك هلق الملف عالواتساب مع خريطة الجناح المصري وأحسن المواقع الفاضية حالياً لقطاع ${active()?.sector||"الأقمشة / الغزل والخيوط / الدنيم والكتان"}.
+      <div class="grid-2">
+        <div class="card">
+          <h3 class="card-title">الحدث والجناح</h3>
+          <ul class="kv-list">
+            <li><span>المعرض</span><strong>Morocco Style & Tex (12)</strong></li>
+            <li><span>الموعد</span><strong>1–4 أبريل 2027</strong></li>
+            <li><span>المكان</span><strong>الجديدة، المغرب</strong></li>
+            <li><span>الجناح</span><strong>الجناح الوطني المصري</strong></li>
+            <li><span>المنظّم</span><strong>مجموعة بيراميدز</strong></li>
+          </ul>
+        </div>
 
-شو رأيك نحكي يوم [الخميس مثلاً] الساعة 11 الصبح 5 دقايق بعد ما تشوفن؟`
-};
-function showScript(key,btn){
- currentScript=key;document.querySelectorAll(".panel .tabs button").forEach(b=>b.classList.remove("active"));
- if(btn)btn.classList.add("active");
- document.getElementById("scriptText").textContent=scripts[key]();
-}
-function copyScript(){copyText(scripts[currentScript]());}
-function nextScript(){
- const keys=Object.keys(scripts),next=(keys.indexOf(currentScript)+1)%keys.length;
- showScript(keys[next],null);
-}
-function waText(){
- const name=selectedName(),hello=selectedContact()?`مرحبا أستاذ ${selectedContact()}، يعطيك العافية`:"مرحبا، يعطيكم العافية";
- if(currentWA==="intro")return `${hello}.
+        <div class="card">
+          <h3 class="card-title">الأسعار التقريبية (/م²)</h3>
+          <ul class="kv-list">
+            <li><span>فردي</span><strong>$350</strong></li>
+            <li><span>مصري (< $1M)</span><strong>~ $160</strong></li>
+            <li><span>مصري (> $1M)</span><strong>~ $230</strong></li>
+          </ul>
+        </div>
 
-معك [اسمك] من معرض المغرب الدولي للأقمشة والمنسوجات (Morocco Style & Tex)، بالجديدة من 1 لـ 4 أبريل 2027.
+        <div class="card">
+          <h3 class="card-title">أرقام الدورة السابقة</h3>
+          <ul class="kv-list">
+            <li><span>زوار مهنيون</span><strong>11,328 من 23 دولة</strong></li>
+            <li><span>لقاءات B2B</span><strong>426 لقاء مباشر</strong></li>
+          </ul>
+        </div>
 
-حابين ندعو شركة ${name} للمشاركة ضمن الجناح المصري. المعرض بيجمع مصانع الملابس الجاهزة والمستوردين وتجار الجملة الباحثين عن الأقمشة الخام والغزول والخيوط والكتان والدنيم.
+        <div class="card">
+          <h3 class="card-title">الزوار والقطاعات</h3>
+          <ul class="kv-list">
+            <li><span>الزوار</span><strong>مصانع ملابس، مستوردون، جملة</strong></li>
+            <li><span>القطاعات</span><strong>أقمشة، خيوط وغزل، دنيم، كتان، خامات</strong></li>
+          </ul>
+        </div>
+      </div>
 
-الدورة الماضية استقبلت 11,328 زائر مهني من 23 دولة، وشهدت 426 لقاء تجاري مباشر (B2B).
+      <div class="card">
+        <h3 class="card-title">5 أسئلة أساسية خلال المكالمة</h3>
+        <ol style="margin:8px 0 0;padding-right:20px;font-size:14px;">
+          <li>هل عندكم تصدير حالياً لشمال أفريقيا أو المغرب؟</li>
+          <li>أي أصناف بتركّزوا عليها أكتر بقطاع <span data-sector-slot></span>؟</li>
+          <li>صادراتكم السنوية أقل من مليون دولار أو أكتر؟</li>
+          <li>كم مساحة تقريبية بتناسب عرض عيناتكم؟</li>
+          <li>شو أنسب موعد نرجع نحكي فيه بعد ما تشوفوا الملف؟</li>
+        </ol>
+      </div>
+    </section>
+  </main>
 
-يسعدنا نبعتلكم البروشور وخريطة الجناح المصري وتفاصيل الأسعار المدعومة.
+  <dialog id="shortcutsDialog">
+    <h3 style="margin:0 0 10px;">اختصارات لوحة المفاتيح</h3>
+    <ul class="kv-list">
+      <li><span>الانتقال للأقسام 1–8</span><span><span class="kbd">1</span> – <span class="kbd">8</span></span></li>
+      <li><span>البحث في الاعتراضات</span><span><span class="kbd">/</span></span></li>
+      <li><span>إغلاق النافذة</span><span><span class="kbd">Esc</span></span></li>
+    </ul>
+    <div style="margin-top:14px;text-align:left;">
+      <button class="pill-btn primary" type="button" onclick="closeShortcuts()">تمام</button>
+    </div>
+  </dialog>
 
-تحياتي،
-فريق Pyramids Group`;
- if(currentWA==="follow")return `${hello}.
+  <div id="toast" class="toast" role="status" aria-live="polite">تم النسخ</div>
 
-شكراً على وقتكم بالمكالمة. متل ما اتفقنا، عم ببعتلكم تفاصيل معرض Morocco Style & Tex 2027، من 1 لـ 4 أبريل بالجديدة – المغرب.
+  <script>
+    const OBJECTIONS = [
+      {
+        q: "1. السعر غالي",
+        r: "بفهمك، بس الفرق كبير بين المشاركة الفردية بـ $350 وبين الجناح المصري يلي بيبدأ تقريباً من $160 أو $230 حسب حجم الصادرات السنوية، وبيضل تقديري لحين تأكيد المنظّم."
+      },
+      {
+        q: "2. ليش المغرب تحديداً؟",
+        r: "المغرب سوق نشط جداً لصناعة الملابس الجاهزة والتصدير لأوروبا، فبتقدروا توصلوا مباشرة لمصانع ومستوردين وتجار جملة يبحثوا عن خامات."
+      },
+      {
+        q: "3. بكير كتير لحتى نقرر",
+        r: "معك حق، بس التحضير واختيار الموقع المناسب بينعملوا مسبقاً. فيني أبعتلك الملف هلّق عالواتساب لتاخدوا فكرة بهدوء."
+      },
+      {
+        q: "4. مين عم يشارك بالمعرض؟",
+        r: "في أجنحة وطنية ودولية وشركات من قطاعات النسيج، وبقدر أبعتلك المعلومات المتوفرة حالياً عن المشاركين والملف التعريفي."
+      },
+      {
+        q: "5. ابعتلي التفاصيل عالواتساب",
+        r: "أكيد، رح أبعتلك هلّق البروشور وتفاصيل الجناح المصري، وإذا في أي سؤال بعد ما تقراه أنا بخدمتك."
+      },
+      {
+        q: "6. مش مهتمين حالياً",
+        r: "ولا يهمك أستاذ [العميل]، مقدّر وقتك. رح أترك الباب مفتوح وإذا تغيّرت الخطط للدورة الجاية منكون سعداء نتواصل."
+      },
+      {
+        q: "7. بدنا وقت أكتر نفكّر",
+        r: "أكيد، بلا أي ضغط. شو رأيك نتواصل يوم [اليوم] الساعة [الوقت] إذا ناسبكم؟"
+      },
+      {
+        q: "8. شو الفوائد الفعلية للمشاركة؟",
+        r: "ظهور مباشر أمام مشترين مهتمين، لقاءات B2B عملية، وبناء علاقات جديدة لفتح أسواق إضافية."
+      }
+    ];
 
-المعرض فرصة لعرض الأقمشة الخام والغزول والخيوط والدنيم والكتان مباشرةً أمام مصانع الملابس الجاهزة والمستوردين وتجار الجملة.
+    const WHATSAPP_MSGS = [
+      {
+        title: "إرسال البروشور",
+        text: "مرحبا أستاذ [العميل]، يعطيك العافية. معك [المندوب]، هادا بروشور معرض Morocco Fashion Style & Tex (1–4 أبريل 2027 – الجديدة، المغرب)."
+      },
+      {
+        title: "إرسال تفاصيل الجناح المصري",
+        text: "أستاذ [العميل]، هي تفاصيل الجناح الوطني المصري ضمن المعرض (تنظيم مجموعة بيراميدز) مع فكرة عن توزيع المساحات بقطاع [القطاع]."
+      },
+      {
+        title: "إرسال الأسعار التقريبية",
+        text: "للمرجعية فقط (أسعار تقريبية لحين تأكيد المنظّم): المشاركة الفردية $350/م²، والجناح المصري تقريباً $160 (أقل من $1M صادرات) أو $230 (أعلى من $1M)."
+      },
+      {
+        title: "متابعة بعد مكالمة لم يُرد عليها",
+        text: "مرحبا أستاذ [العميل]، حاولت أتصل فيك بخصوص الجناح المصري في Morocco Style & Tex 2027. وقت ما يناسبك خبرني."
+      },
+      {
+        title: "متابعة بعد طلب معلومات إضافية",
+        text: "أستاذ [العميل]، بعتلك المعلومات الإضافية الخاصة بقطاع [القطاع]، وإذا بدك نرتب اتصال سريع يشرحها."
+      },
+      {
+        title: "السؤال عن مراجعة الملف",
+        text: "مرحبا أستاذ [العميل]، يعطيك العافية. قدرتوا تطّلعوا على ملف الجناح المصري؟"
+      },
+      {
+        title: "ترتيب مكالمة أخرى",
+        text: "أستاذ [العميل]، شو رأيك نعمل مكالمة سريعة يوم [اليوم] الساعة [الوقت]؟"
+      }
+    ];
 
-رح نشارك معكم البروشور وخريطة الجناح المصري، وإذا بتحبوا منرتّب اتصال قصير لنراجع العرض المالي والمساحة المناسبة لشركة ${name}.
+    function val(id, fallback) {
+      const el = document.getElementById(id);
+      const v = el ? el.value.trim() : "";
+      return v || fallback;
+    }
 
-بانتظار ردكم، وشكراً إلكم.`;
- return `${hello}.
+    function personalize(text) {
+      const customer = val("customerName", "[اسم العميل]");
+      const sales = val("salesName", "[اسمك]");
+      const sector = val("sector", "[القطاع]");
+      const day = val("followupDay", "[اليوم]");
+      const time = val("followupTime", "[الوقت]");
 
-ملخص أسعار المشاركة ضمن الجناح المصري في Morocco Style & Tex 2027:
-• السعر الفردي: 350 دولار/م².
-• صادرات سنوية أقل من مليون دولار: حوالي 160 دولار/م² (توفير أكتر من 50%).
-• صادرات سنوية أكثر من مليون دولار: حوالي 230 دولار/م².
+      return text
+        .replaceAll("[اسم العميل]", customer)
+        .replaceAll("[العميل]", customer)
+        .replaceAll("[اسمك]", sales)
+        .replaceAll("[المندوب]", sales)
+        .replaceAll("[القطاع]", sector)
+        .replaceAll("[اليوم]", day)
+        .replaceAll("[الوقت]", time);
+    }
 
-المعرض من 1 لـ 4 أبريل 2027 في الجديدة – المغرب.
+    function renderLists() {
+      const objContainer = document.getElementById("objectionsList");
+      objContainer.innerHTML = OBJECTIONS.map((item, idx) => `
+        <details class="obj-item" data-search="${(item.q + " " + item.r).toLowerCase()}">
+          <summary>${item.q} <span class="tag">رد جاهز</span></summary>
+          <div class="details-body">
+            <div class="card-top" style="margin-top:10px;">
+              <span class="tag">الرد المقترح</span>
+              <button class="copy-btn" type="button" data-copy-target="obj-r-${idx}">نسخ</button>
+            </div>
+            <div id="obj-r-${idx}" class="script-box">${personalize(item.r)}</div>
+          </div>
+        </details>
+      `).join("");
 
-إذا بتخبرونا إذا صادراتكم السنوية تقريباً تحت المليون دولار أو فوقه، منبعتلكم العرض المالي المناسب مع خريطة الجناح المصري والمواقع المتاحة لشركة ${name}.`;
-}
-function showWhatsApp(key,btn){
- currentWA=key;document.querySelectorAll("#whatsappText").forEach(()=>{});
- document.querySelectorAll(".panel").forEach(p=>{if(p.querySelector("#whatsappText"))p.querySelectorAll(".tabs button").forEach(b=>b.classList.remove("active"));});
- if(btn)btn.classList.add("active");
- document.getElementById("whatsappText").textContent=waText();
-}
-function copyWhatsApp(){copyText(waText());}
-function copyText(text){
- if(navigator.clipboard&&window.isSecureContext)navigator.clipboard.writeText(text).then(()=>alert("تم النسخ"));
- else{const t=document.createElement("textarea");t.value=text;document.body.appendChild(t);t.select();document.execCommand("copy");t.remove();alert("تم النسخ");}
-}
-function startTimer(){
- if(!active()){alert("اختار شركة أولاً");return;}
- if(timerInterval)return;
- timerInterval=setInterval(()=>{timerSeconds++;renderTimer();},1000);
- document.getElementById("callMessage").textContent="المكالمة جارية مع "+active().name;
-}
-function pauseTimer(){clearInterval(timerInterval);timerInterval=null;}
-function resetTimer(){pauseTimer();timerSeconds=0;renderTimer();}
-function renderTimer(){
- const h=String(Math.floor(timerSeconds/3600)).padStart(2,"0");
- const m=String(Math.floor(timerSeconds%3600/60)).padStart(2,"0");
- const s=String(timerSeconds%60).padStart(2,"0");
- document.getElementById("timer").textContent=`${h}:${m}:${s}`;
-}
-function logCall(){
- const c=active();if(!c){alert("اختار شركة أولاً");return;}
- db.logs.unshift({company:c.name,status:"مكالمة بدأت / تم تسجيلها",time:new Date().toLocaleString("ar"),notes:"مدة المكالمة حتى الآن: "+timerSeconds+" ثانية"});
- c.status="تم التواصل";persist();renderAll();
-}
-function saveCallResult(){
- const c=active();if(!c){alert("اختار شركة أولاً");return;}
- const status=document.getElementById("callStatus").value;
- const notes=clean(document.getElementById("callNotes").value);
- const follow=document.getElementById("followDate").value;
- c.status=status;
- if(notes)c.notes=(c.notes?c.notes+"\n":"")+new Date().toLocaleDateString("ar")+" — "+notes;
- db.logs.unshift({company:c.name,status,time:new Date().toLocaleString("ar"),notes:notes+(follow?" | متابعة: "+follow:"")});
- persist();document.getElementById("callNotes").value="";renderAll();
-}
-function renderLogs(){
- document.getElementById("logTable").innerHTML=db.logs.slice(0,100).map(l=>`<tr><td>${esc(l.company)}</td><td>${esc(l.status)}</td><td>${esc(l.time)}</td><td>${esc(l.notes)}</td></tr>`).join("")||'<tr><td colspan="4">لا توجد اتصالات مسجلة بعد.</td></tr>';
-}
-function renderStats(){
- document.getElementById("totalCount").textContent=db.companies.length;
- document.getElementById("contactedCount").textContent=db.companies.filter(c=>c.status!=="لم يتم التواصل").length;
- document.getElementById("followCount").textContent=db.companies.filter(c=>c.status==="متابعة"||c.status==="مهتم").length;
-}
-function renderAll(){
- renderCompanies();renderSelected();renderStats();renderLogs();
- document.getElementById("scriptText").textContent=scripts[currentScript]();
- document.getElementById("whatsappText").textContent=waText();
-}
-function csvEscape(v){return '"'+String(v??"").replace(/"/g,'""')+'"';}
-function downloadCSV(name,rows){
- const csv="\uFEFF"+rows.map(r=>r.map(csvEscape).join(",")).join("\r\n");
- const a=document.createElement("a"),url=URL.createObjectURL(new Blob([csv],{type:"text/csv;charset=utf-8"}));
- a.href=url;a.download=name;a.click();URL.revokeObjectURL(url);
-}
-function exportCSV(){
- downloadCSV("morocco-tex-companies.csv",[
- ["Company","Country","Contact","Role","Phone","Email","Sector","Status","Notes"],
- ...db.companies.map(c=>[c.name,c.country,c.contact,c.role,c.phone,c.email,c.sector,c.status,c.notes])
- ]);
-}
-function exportLogs(){
- downloadCSV("morocco-tex-call-logs.csv",[
- ["Company","Status","Date","Notes"],...db.logs.map(l=>[l.company,l.status,l.time,l.notes])
- ]);
-}
-function toggleTheme(){
- db.theme=db.theme==="dark"?"light":"dark";
- document.documentElement.dataset.theme=db.theme==="dark"?"dark":"";
- persist();
-}
-function showHelp(){
- alert("اختصارات لوحة المفاتيح:\nAlt + 1: الافتتاحية\nAlt + 2: العرض\nAlt + 3: الفوائد\nAlt + 4: الاعتراضات\nAlt + 5: التسكير\nAlt + S: بدء/إيقاف المؤقت\nAlt + C: نسخ نص المكالمة");
-}
-document.addEventListener("keydown",e=>{
- if(!e.altKey)return;
- const map={"1":"opening","2":"pitch","3":"benefits","4":"objections","5":"closing"};
- if(map[e.key])showScript(map[e.key],null);
- if(e.key.toLowerCase()==="s"){timerInterval?pauseTimer():startTimer();}
- if(e.key.toLowerCase()==="c")copyScript();
-});
-document.documentElement.dataset.theme=db.theme==="dark"?"dark":"";
-renderAll();
-showScript("opening",document.querySelector(".panel .tabs button"));
-showWhatsApp("intro",document.querySelector("#whatsappText").parentElement.querySelector(".tabs button"));
-</script>
+      const waContainer = document.getElementById("whatsappList");
+      waContainer.innerHTML = WHATSAPP_MSGS.map((msg, idx) => `
+        <div class="card">
+          <div class="card-top">
+            <h3 class="card-title">${msg.title}</h3>
+            <button class="copy-btn" type="button" data-copy-target="wa-m-${idx}">نسخ</button>
+          </div>
+          <div id="wa-m-${idx}" class="script-box">${personalize(msg.text)}</div>
+        </div>
+      `).join("");
+
+      filterObjections();
+    }
+
+    function renderAll() {
+      const customer = val("customerName", "[اسم العميل]");
+      const sales = val("salesName", "[اسمك]");
+      const sector = val("sector", "[القطاع]");
+      const day = val("followupDay", "[اليوم]");
+      const time = val("followupTime", "[الوقت]");
+
+      document.querySelectorAll("[data-sector-slot]").forEach(el => {
+        el.textContent = sector;
+      });
+
+      document.getElementById("script-open-main").textContent =
+`مرحبا أستاذ ${customer}، يعطيك العافية. معك ${sales} من معرض المغرب الدولي للأقمشة والمنسوجات Morocco Style & Tex، يلي رح يصير من 1 لـ 4 أبريل 2027 بمدينة الجديدة بالمغرب.
+
+عم بتواصل معك بخصوص الجناح المصري. مهتمين تعرضوا منتجاتكم وتتواصلوا مع مصانع الملابس الجاهزة والمستوردين بالمغرب؟ فيني أبعتلك التفاصيل عالواتساب أو أعطيك فكرة سريعة هلّق.`;
+
+      document.getElementById("script-open-gatekeeper").textContent =
+        "ممكن تساعدني مين الشخص المسؤول عن التصدير أو المشاركة بالمعارض الدولية؟ وإذا بتقدر تحوّلني عليه بكون ممنون كتير.";
+
+      document.getElementById("script-pitch-main").textContent =
+`الفكرة ببساطة إنو المعرض بيجمع مورّدي الأقمشة والخيوط والغزل والكتان والدنيم مع مصانع الملابس الجاهزة والمستوردين وتجار الجملة.
+
+يعني في فرصة تعرضوا منتجاتكم مباشرة قدّام مشترين مهتمين بالخامات ويفتحوا علاقات تجارية جديدة.
+
+المعرض من تنظيم مجموعة بيراميدز، وعنده خبرة بتنظيم المعارض. بالدورة السابقة سجّل المعرض 11,328 زائر مهني من 23 دولة، وصار 426 لقاء تجاري مباشر B2B.
+
+وفي جناح مصري مخصص للشركات المصرية، مع أسعار مشاركة خاصة.`;
+
+      document.getElementById("script-price-explain").textContent =
+        `الأسعار حالياً تقديرية لحين تأكيدها من المنظّم: المشاركة الفردية بـ $350 للمتر، بينما الجناح المصري بيكون تقريباً $160 إذا الصادرات أقل من مليون دولار، أو تقريباً $230 إذا أعلى من مليون دولار.`;
+
+      document.getElementById("close-main").textContent =
+`ممتاز أستاذ ${customer}، رح أبعتلك هلّق الملف عالواتساب مع تفاصيل الجناح المصري وخريطة المعرض والمعلومات الخاصة بقطاع ${sector}.
+
+شو رأيك نرجع نحكي يوم ${day} الساعة ${time}، بعد ما تاخد فرصة تطّلع على التفاصيل؟`;
+
+      document.getElementById("close-interested").textContent =
+        `عظيم أستاذ ${customer}، رح أبعتلك التفاصيل والتأكيدات المبدئية عالواتساب، وبنتابع يوم ${day} الساعة ${time}.`;
+
+      document.getElementById("close-callback").textContent =
+        `ولا يهمك أستاذ ${customer}، سجّلت نرجع نتواصل يوم ${day} الساعة ${time}. يعطيك العافية.`;
+
+      document.getElementById("close-not-interested").textContent =
+        `مشكور جداً أستاذ ${customer} على وقتك، بنترك الباب مفتوح لأي فرصة مستقبلية.`;
+
+      document.getElementById("close-wa").textContent =
+        `تمام أستاذ ${customer}، رح يوصلك الملف عالواتساب خلال لحظات، وخبرني إذا في أي استفسار.`;
+
+      renderLists();
+    }
+
+    function filterObjections() {
+      const q = (document.getElementById("objSearch").value || "").trim().toLowerCase();
+      document.querySelectorAll(".obj-item").forEach(el => {
+        const hay = el.getAttribute("data-search") || "";
+        el.style.display = (!q || hay.includes(q)) ? "" : "none";
+      });
+    }
+
+    function switchTab(tab) {
+      document.querySelectorAll(".nav-tab").forEach(btn => {
+        btn.classList.toggle("active", btn.dataset.tab === tab);
+      });
+      document.querySelectorAll(".section").forEach(sec => {
+        sec.classList.toggle("active", sec.id === "sec-" + tab);
+      });
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    }
+
+    function clearPersonalization() {
+      ["customerName", "salesName", "followupDay", "followupTime"].forEach(id => {
+        document.getElementById(id).value = "";
+      });
+      document.getElementById("sector").selectedIndex = 0;
+      renderAll();
+      showToast("تم مسح الحقول");
+    }
+
+    function showToast(msg) {
+      const t = document.getElementById("toast");
+      t.textContent = msg;
+      t.classList.add("show");
+      clearTimeout(window.__toastTimer);
+      window.__toastTimer = setTimeout(() => t.classList.remove("show"), 1600);
+    }
+
+    document.addEventListener("click", async (e) => {
+      const btn = e.target.closest("[data-copy-target]");
+      if (!btn) return;
+      const target = document.getElementById(btn.dataset.copyTarget);
+      if (!target) return;
+      const text = target.innerText.trim();
+      try {
+        await navigator.clipboard.writeText(text);
+      } catch {
+        const ta = document.createElement("textarea");
+        ta.value = text;
+        document.body.appendChild(ta);
+        ta.select();
+        document.execCommand("copy");
+        ta.remove();
+      }
+      btn.classList.add("copied");
+      const prev = btn.textContent;
+      btn.textContent = "تم النسخ ✓";
+      showToast("تم نسخ الجملة");
+      setTimeout(() => {
+        btn.classList.remove("copied");
+        btn.textContent = prev;
+      }, 1200);
+    });
+
+    const TAB_KEYS = ["prep", "open", "pitch", "pricing", "objections", "whatsapp", "close", "cheat"];
+    document.addEventListener("keydown", (e) => {
+      const dialog = document.getElementById("shortcutsDialog");
+      if (e.key === "Escape" && dialog.open) {
+        dialog.close();
+        return;
+      }
+      const tag = document.activeElement?.tagName;
+      const typing = tag === "INPUT" || tag === "SELECT" || tag === "TEXTAREA";
+      if (!typing && TAB_KEYS[Number(e.key) - 1]) {
+        switchTab(TAB_KEYS[Number(e.key) - 1]);
+      } else if (!typing && e.key === "/") {
+        e.preventDefault();
+        switchTab("objections");
+        setTimeout(() => document.getElementById("objSearch").focus(), 50);
+      } else if (!typing && e.key === "?") {
+        openShortcuts();
+      }
+    });
+
+    function openShortcuts() {
+      document.getElementById("shortcutsDialog").showModal();
+    }
+    function closeShortcuts() {
+      document.getElementById("shortcutsDialog").close();
+    }
+
+    renderAll();
+  </script>
 </body>
 </html>
